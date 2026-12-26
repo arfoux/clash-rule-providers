@@ -1,9 +1,9 @@
-# Version: 202612251240
+# Version: 202612260006
 # Title: oisd small
 # Description: Block. Don't break.
 # Syntax: Domains (wildcards)
-# Entries: 69721
-# Last modified: 2026-12-25T12:40:46+0000
+# Entries: 69819
+# Last modified: 2026-12-26T00:06:05+0000
 # Expires: 1 hours
 # License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 # Maintainer: Stephan van Ruth
@@ -3788,6 +3788,9 @@ payload:
   - +.ad-flow.com
   - +.ad-generation.jp
   - +.ad-hatena.com
+  - +.ad-host-backup-america.oss-us-west-1.aliyuncs.com
+  - +.ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+  - +.ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
   - +.ad-locus.com
   - +.ad-log-upload-os.hoyoverse.com
   - +.ad-m.asia
@@ -6908,6 +6911,7 @@ payload:
   - +.amkcuwli.in
   - +.amkdipsafdpo.in
   - +.amknvjsbjwqzb.online
+  - +.amkqtmjpkhygi.space
   - +.amkuayezfbcyp.online
   - +.ammankalians.qpon
   - +.ammhmvurnghxn.space
@@ -9702,6 +9706,7 @@ payload:
   - +.avfdikaldj.in
   - +.avfxntowvyswv.site
   - +.avgony.xyz
+  - +.avhnufwzao.in
   - +.avhtaapxml.com
   - +.avhxlgougslod.space
   - +.avifwlqraveqt.online
@@ -9939,6 +9944,7 @@ payload:
   - +.ayxbetuxafa.com
   - +.ayyegtlbnqown.space
   - +.ayyg.org
+  - +.ayylqnklsouzt.site
   - +.ayzchrofpyqir.online
   - +.az.nzn.io
   - +.azamzikbgscyk.space
@@ -10511,6 +10517,7 @@ payload:
   - +.bbtvpnqyvdzmq.website
   - +.bbtzmolquyfhe.website
   - +.bbunieesjwuiz.space
+  - +.bbuqyfjpqcukz.site
   - +.bbuydpkkokdzsn.com
   - +.bbvsfhmdpkyrf.online
   - +.bbxkqbbqwzojv.space
@@ -12282,6 +12289,7 @@ payload:
   - +.bsmyaurgljhae.online
   - +.bsnddbvtacupt.website
   - +.bsngbnoaqvgns.space
+  - +.bspsqqnnampfr.space
   - +.bsptcqnovtxdq.site
   - +.bspyoibtwrrc.com
   - +.bsqhqpzlidgjj.site
@@ -14056,6 +14064,7 @@ payload:
   - +.ciaurrmnunfps.online
   - +.ciboriababasu.cfd
   - +.cibptyzwua.in
+  - +.cibtrwfdwjvfo.site
   - +.cibvjgghtqwzx.site
   - +.cicada.getgust.com
   - +.cicebrvdvnibmh.com
@@ -14174,6 +14183,7 @@ payload:
   - +.ckaibkxlldgui.site
   - +.ckauyijrivige.site
   - +.ckbwbclddktqr.space
+  - +.ckdikcjizlcsc.website
   - +.ckfkkwjvpcsbw.site
   - +.ckgbulrcgantw.space
   - +.ckglrdomnwddc.online
@@ -15410,7 +15420,6 @@ payload:
   - +.cosetengarb.com
   - +.cosmopolitanprawn.com
   - +.cosmosmountain.com
-  - +.cosmosstorm.mobi
   - +.cosponsorgarnetmorphing.com
   - +.cosshencoital.com
   - +.costco-adbutler.com
@@ -15636,6 +15645,7 @@ payload:
   - +.cq3gblk8lq9co826kvn.cfd
   - +.cq5nsp7kya.com
   - +.cqamfaezocuvt.space
+  - +.cqbkkpnrupdvk.online
   - +.cqbxk55j7pxnl69c2q.cfd
   - +.cqcounter.com
   - +.cqcsvgiryffsf.online
@@ -16206,6 +16216,7 @@ payload:
   - +.cuuunrzplrqwe.website
   - +.cuvannuqxzpek.space
   - +.cuvdgkiq.com
+  - +.cuvnuxnequtgg.online
   - +.cuwqhujkat.in
   - +.cuynezbxgjxwr.online
   - +.cuyvlwogxvjiu.website
@@ -16259,6 +16270,7 @@ payload:
   - +.cwdbfkjlmiqst.online
   - +.cwdzlkevtbhms.website
   - +.cwebttfvazagb.site
+  - +.cwgzlwwrbfgvc.website
   - +.cwhjirncjhrmo.site
   - +.cwhxsz.com
   - +.cwi.re
@@ -16319,6 +16331,7 @@ payload:
   - +.cxxjkmdjn.com
   - +.cxy88.friok.com
   - +.cxyfiyqatfbjx.space
+  - +.cxzpdbgtudtaq.site
   - +.cyachalbbofrw.online
   - +.cyafskdlykiou.online
   - +.cyaijllypnzgl.online
@@ -16493,6 +16506,7 @@ payload:
   - +.d10lv7w3g0jvk9.cloudfront.net
   - +.d10nkw6w2k1o10.cloudfront.net
   - +.d10psrq44igbex.cloudfront.net
+  - +.d10sbd116h2zht.cloudfront.net
   - +.d10wfab8zt419p.cloudfront.net
   - +.d10zmv6hrj5cx1.cloudfront.net
   - +.d10zqflh5ol9cq.cloudfront.net
@@ -17898,6 +17912,7 @@ payload:
   - +.daroptiy.com
   - +.dartleschili.rest
   - +.darxriodt.in
+  - +.darzaibcxqglm.space
   - +.dascicwcirkij.site
   - +.dasegurdle.click
   - +.dasensiblem.org
@@ -18211,7 +18226,6 @@ payload:
   - +.dd.nexvoxi.com
   - +.dd.reuters.com
   - +.dd.thedjpack.com
-  - +.dd1.diymianmo.com
   - +.dd133.com
   - +.dd56f6c93d.415f764d57.com
   - +.dd6ym5in4ovm3.cloudfront.net
@@ -18368,6 +18382,7 @@ payload:
   - +.deehalig.net
   - +.deemphotousage.com
   - +.deep-content.io
+  - +.deepads.ru
   - +.deepcloudfield.com
   - +.deepdive.zum.com
   - +.deeperregardingcontend.com
@@ -21163,6 +21178,7 @@ payload:
   - +.efmirkvvfyihr.site
   - +.efmjvchffbmar.online
   - +.efmurkagwzgyy.space
+  - +.efnlidqjvyrjv.site
   - +.efoepfgcitoqe.online
   - +.efonhlozhvqht.website
   - +.efpaprrpjzzao.website
@@ -22044,6 +22060,7 @@ payload:
   - +.esozdcn.icu
   - +.espebwvbducri.space
   - +.espfwgdkarzwj.space
+  - +.esphfkhhdbcvm.website
   - +.espzkaucwicob.space
   - +.esrh-defender.pro
   - +.essaylogicdoubt.com
@@ -23781,6 +23798,7 @@ payload:
   - +.fjprxkjxvzagy.online
   - +.fjsgnrvkafyrh.space
   - +.fjsgshqhngqkp.site
+  - +.fjskewyhqxman.site
   - +.fjsmzymmzjyck.online
   - +.fjtpqjyqhmepm.online
   - +.fjtvobmsspten.online
@@ -23980,6 +23998,7 @@ payload:
   - +.fm-analytics-api.pocketfm.com
   - +.fm-analytics.cloudbees.io
   - +.fmaiyleoxlfbm.online
+  - +.fmaozqwrpnzkt.website
   - +.fmazwqtzwcfym.website
   - +.fmbvrfalmzayi.online
   - +.fmbzhectns.com
@@ -23987,6 +24006,7 @@ payload:
   - +.fmcnbmrafxjwq.website
   - +.fmdyjeawxxqqq.space
   - +.fmeeelobzlamc.space
+  - +.fmekdtygfcmdp.space
   - +.fmeounjodrepw.site
   - +.fmepuzstjrkqv.website
   - +.fmfaxmvlywbvm.website
@@ -24016,6 +24036,7 @@ payload:
   - +.fmpub.net
   - +.fmpyblulujqff.online
   - +.fmqppppgvltit.site
+  - +.fmqucppsqrzdy.space
   - +.fmrdwywbvqusa.website
   - +.fmsads.com
   - +.fmumtbonosene.space
@@ -24071,6 +24092,7 @@ payload:
   - +.fnzidpnvumkrm.site
   - +.fo72jlzh6m44jyjhmzyor.cyou
   - +.fo9wlrmetlec8qkpkmtl216g.cyou
+  - +.foavyfbidcctu.space
   - +.focas.jp
   - +.focfyjxyjijnq.site
   - +.focmngrznddkz.online
@@ -24203,6 +24225,7 @@ payload:
   - +.forworksyconus.com
   - +.fosjbopwndlgd.space
   - +.foskbohuqbwbe.site
+  - +.fossilsapnea.cfd
   - +.fotao9.com
   - +.fotwupmfmlace.space
   - +.foudebfbfvsom.space
@@ -24487,6 +24510,7 @@ payload:
   - +.frozryxu.in
   - +.frp8r3le9c.com
   - +.frpprbdipakwp.space
+  - +.frqdriyjtmzfv.site
   - +.frqekpjbgfnew.space
   - +.frrhcvblgskvz.site
   - +.frrkdiszpiclc.online
@@ -24559,6 +24583,7 @@ payload:
   - +.ftflqcbjxbonu.space
   - +.fthamypohsyoc.space
   - +.fthnqvbkyiuxm.website
+  - +.ftkadaehtkebl.website
   - +.ftkhknxsfimhp.site
   - +.ftkpawufdzwvy.online
   - +.ftksrnkazgilp.space
@@ -24607,6 +24632,7 @@ payload:
   - +.fuclctdrjcvhs.online
   - +.fucwufaprni.com
   - +.fudzfqvxnwbzc.site
+  - +.fudzhlfwydcbc.space
   - +.fuecnkpqtnkjp.space
   - +.fueslimsigpbz.online
   - +.fuf.51vhkhkjh9yjpe.cyou
@@ -24737,6 +24763,7 @@ payload:
   - +.fvwhouxoaytpi.online
   - +.fvxawkckcdbux.website
   - +.fvxdgwxvghjfu.online
+  - +.fvywfhjjakgpd.space
   - +.fwahajqf.in
   - +.fwauojntpykwy.online
   - +.fwbdfg5n6.com
@@ -25660,6 +25687,8 @@ payload:
   - +.giddyreport.com
   - +.gie0izinx.com
   - +.giemcusetaqqe.space
+  - +.gif.7mmtv.sx
+  - +.gif.7tv066.com
   - +.gifpxobkcwkpk.online
   - +.giftandgamecentral.com
   - +.gifted-dealer.pro
@@ -26900,6 +26929,7 @@ payload:
   - +.gwngokhbfqybo.space
   - +.gwqqrqqpupvvm.site
   - +.gwrqslmseajux.site
+  - +.gwufrnrnioheo.site
   - +.gwvdcsktrvzjc.site
   - +.gwvnfgphqirtq.site
   - +.gwxxvkjahqe.com
@@ -27366,6 +27396,7 @@ payload:
   - +.hcjjizmrsilri.online
   - +.hcjwq.cn
   - +.hcjzvzvavb.com
+  - +.hckeqmxygudcc.website
   - +.hckhnvotwnchr.site
   - +.hckjpxuqtzzoe.online
   - +.hcl6pwowqv.com
@@ -27543,6 +27574,7 @@ payload:
   - +.helpfulspring.com
   - +.helvellreest.com
   - +.helvineslaked.rest
+  - +.hely.tech
   - +.hem41xm47.com
   - +.hemenindir.to
   - +.hemineedunks.com
@@ -28730,6 +28762,7 @@ payload:
   - +.hyena.wearegray.co
   - +.hyeqzfqgubqkj.space
   - +.hyfencynnrymv.site
+  - +.hyfscwqtjftrx.site
   - +.hygckbylqhutq.website
   - +.hygeisthaida.cyou
   - +.hygienicpee.com
@@ -29232,6 +29265,7 @@ payload:
   - +.iginimhtppjum.website
   - +.igkhupjtzyaaa.space
   - +.iglinptrmtzff.site
+  - +.iglprhtqpofzb.website
   - +.ignateignatepredominanteatable.com
   - +.ignateignatetame.com
   - +.ignefkiypvogx.site
@@ -29371,6 +29405,7 @@ payload:
   - +.ikdttmwzfbfdg.space
   - +.ikecwekdmbftc.space
   - +.ikevxbvgyaued.site
+  - +.ikeybkdnswmrl.space
   - +.ikfchkzsqdpmb.online
   - +.ikfe4izuhbyqrw8gi8gcmiut1oi18vj.rest
   - +.ikgkbzkaxdbxn.website
@@ -30164,6 +30199,7 @@ payload:
   - +.ipcc.vnpt.com.vn
   - +.ipctwefbgpiqk.online
   - +.ipdfqnxlimfcr.site
+  - +.ipdfwswjxhqvr.website
   - +.ipdqegogqbgwa.space
   - +.ipdwhvsrnrjfb.space
   - +.ipebzusuwuxwl.site
@@ -30309,6 +30345,7 @@ payload:
   - +.isabellaentire.com
   - +.isanalyze.com
   - +.isawthenews.com
+  - +.isbaqkybfuzff.space
   - +.isbcnxwhogfqj.site
   - +.isbdgundjlqjy.site
   - +.isboost.co.jp
@@ -30860,6 +30897,7 @@ payload:
   - +.jbnkvvvgawjdd.site
   - +.jboppyhawqzfo.online
   - +.jbowosrjcuqgu.space
+  - +.jbpedlysrhtmq.online
   - +.jbpqyfefyppfff.com
   - +.jbptzpyfnbakb.space
   - +.jbpxftegijjxt.space
@@ -31032,6 +31070,7 @@ payload:
   - +.jevybnmrhousp.site
   - +.jewellerybroadlyisabella.com
   - +.jewelsobstructionerosion.com
+  - +.jewhxirmzjpug.online
   - +.jexbndsybbpni.space
   - +.jexphjnpjnyvv.online
   - +.jeycmzwemqzfr.com
@@ -31240,6 +31279,7 @@ payload:
   - +.jiydbkfdwoxwe.space
   - +.jiyrljjteuhoe.space
   - +.jiz4pa4hu.com
+  - +.jizjiracko.de
   - +.jizzarchives.com
   - +.jj0vthns6k.com
   - +.jj5zwmzcze.com
@@ -31260,6 +31300,7 @@ payload:
   - +.jjkfimmlqbfoj.space
   - +.jjktfyqbzmnms.website
   - +.jjl4eob8mm.com
+  - +.jjlhrwblrroyg.website
   - +.jjlhwdgrrqjzo.space
   - +.jjmfcjmuyuzbx.site
   - +.jjmsoscyrelxn.space
@@ -32195,6 +32236,7 @@ payload:
   - +.kabqgaklabehk.website
   - +.kabulibegay.cyou
   - +.kaceynvzwszhj.space
+  - +.kaclmkrgfoyfr.site
   - +.kacmmehilcgoc.online
   - +.kacq.cn
   - +.kadam.net
@@ -32341,6 +32383,7 @@ payload:
   - +.kcfrfiwoqzwda.site
   - +.kcgjjpqihtwly.online
   - +.kchzcejxwgnyk.space
+  - +.kcjwonpdjsixl.website
   - +.kckilfbzuckfx.site
   - +.kcldlqybhdgdk.site
   - +.kclftdszbdxhi.online
@@ -32377,6 +32420,7 @@ payload:
   - +.kdfmxpdsstyfo.online
   - +.kdfthimcxottk.online
   - +.kdfxyazua.com
+  - +.kdgqkhfqomhak.online
   - +.kdhgwxwkpbxbf.site
   - +.kdhhpgbbnfgwl.online
   - +.kdhwaqcwpqvwo.website
@@ -32568,6 +32612,7 @@ payload:
   - +.kguvnnjbznanx.online
   - +.kgvhlxcevwbsb.space
   - +.kgvuhnihhxiyf.site
+  - +.kgvvdvmsshnmx.website
   - +.kgyniewjoxgngfw8n.cyou
   - +.kgzfmbpkbydoj.online
   - +.kh.suno.vn
@@ -32987,6 +33032,7 @@ payload:
   - +.kokmwwsshmhup.online
   - +.kokokbttinjuf.space
   - +.kokrabirddom.qpon
+  - +.kokvhodstlbdk.website
   - +.koleyo.xyz
   - +.kolkkaflatcap.com
   - +.kollerhool.cyou
@@ -33652,7 +33698,6 @@ payload:
   - +.larkinflate.com
   - +.larklilac.com
   - +.larkocean.com
-  - +.larksnonairzachun.cfd
   - +.larkthunder.me
   - +.larmgeufbmqpn.online
   - +.larnox.info
@@ -33826,6 +33871,7 @@ payload:
   - +.ldbjbcfwghpw.com
   - +.lddrxtxmpugjf.space
   - +.ldeynhbwubazc.space
+  - +.ldfcdqjpotwlt.site
   - +.ldfttidohyreh.online
   - +.ldfyjedytzkpx.space
   - +.ldgwfzopxopoq.online
@@ -34017,6 +34063,7 @@ payload:
   - +.levxyipnritcw.website
   - +.lewd.ws
   - +.lewdl.com
+  - +.lewpzyehfblrg.site
   - +.lex.toss.im
   - +.lexicoggeegaw.website
   - +.lexniyqceasrv.online
@@ -34060,6 +34107,7 @@ payload:
   - +.lfwotwipuezvd.online
   - +.lfxm6qdn0.com
   - +.lfyatgjipbutg.website
+  - +.lfyftgkaljftg.online
   - +.lfyvmfwstlujm.space
   - +.lfzerayskzafi.online
   - +.lg.lotus.vn
@@ -34134,6 +34182,7 @@ payload:
   - +.lhmdjhipzmkpg.space
   - +.lhmkjtnhstesl.website
   - +.lhmos.com
+  - +.lhnckqpwxmycv.space
   - +.lhomwfgowxomh.online
   - +.lhpljmspede.com
   - +.lhqqycowxeeql.site
@@ -35337,6 +35386,7 @@ payload:
   - +.lqukunpcegkfy.website
   - +.lqvwbekhsnpfb.space
   - +.lqvz7e4xa.com
+  - +.lqxyabmxemiew.space
   - +.lqyefzjryxsfa.site
   - +.lqzayorfcnisr.site
   - +.lqzwpvmxyxfap.space
@@ -38760,6 +38810,7 @@ payload:
   - +.merosspondee.cfd
   - +.merrilyoval.com
   - +.merry-evidence.pro
+  - +.mervhkjgcjuiw.site
   - +.mescalfalsie.click
   - +.mesnagebobble.com
   - +.mesqwrte.net
@@ -39018,6 +39069,7 @@ payload:
   - +.mhabpggbogdps.site
   - +.mhaqoffcj7.com
   - +.mharavczumra.in
+  - +.mhdedwuoizacg.space
   - +.mhdehwluwxlcq.com
   - +.mhdhecithlyem.website
   - +.mhdrvicmuxzyl.site
@@ -39216,6 +39268,7 @@ payload:
   - +.misguidedarticle.pro
   - +.misguidedshelves.com
   - +.mishandlepretty.com
+  - +.mismeetpernine.cfd
   - +.misovxorsrti.in
   - +.missena.io
   - +.missherself.com
@@ -39311,6 +39364,7 @@ payload:
   - +.mkcf-defender.pro
   - +.mkecozxxvaoul.website
   - +.mkefhmdydhnck.site
+  - +.mkegrnpeaaldz.space
   - +.mkehaniyybtru.online
   - +.mkekzahca.com
   - +.mkelhekragud.in
@@ -39940,6 +39994,7 @@ payload:
   - +.mqnwlxinqnxeg.website
   - +.mqo60hadqz.com
   - +.mqogbojmfxtpq.space
+  - +.mqopjpieylrxl.online
   - +.mqpzwopwtpcwg.website
   - +.mqqad.html5.qq.com
   - +.mqqhfyfavftyk.com
@@ -40030,6 +40085,7 @@ payload:
   - +.mshago.com
   - +.msikkkxbjcxyw.website
   - +.msite.baidu.com
+  - +.msjumnyjcuwwh.online
   - +.msjyzcuvitsht.site
   - +.mskdipevntnhj.online
   - +.mslimofdbkqsr.space
@@ -40324,6 +40380,7 @@ payload:
   - +.mxfqemzyjkwz.com
   - +.mxgeppnjtbyig.site
   - +.mxgjuoycnxfgn.website
+  - +.mxhmutemeuuxt.online
   - +.mxhybnnilsini.site
   - +.mxirylhzpkbtw.space
   - +.mxizjfeqmnmzc.site
@@ -41093,6 +41150,7 @@ payload:
   - +.nghivugi92.com
   - +.nghnbogvkojlk.space
   - +.ngicwqnazmecv.online
+  - +.ngiiunyvbeedi.website
   - +.ngisnabamsxmp.space
   - +.ngjmbezvfwwmf.website
   - +.ngksmiemlxfik.website
@@ -41449,6 +41507,7 @@ payload:
   - +.nn1cw.2kf8i5nfucl5fyw6rgw7o6.cyou
   - +.nnacfikowpsjw.online
   - +.nnakbqdeqeqyv.site
+  - +.nnblgilknrkjh.website
   - +.nnblhywxxvofw.space
   - +.nndauituswshm.space
   - +.nndsqdjpcrhan.site
@@ -41561,6 +41620,7 @@ payload:
   - +.nope.xn--ygba1c.wtf
   - +.nopecaptivity.com
   - +.nopewrhyjbp.com
+  - +.nophmhqowvyyf.online
   - +.noqxfuqrbngpi.space
   - +.nordpane.xyz
   - +.noriceplage.rest
@@ -42279,6 +42339,7 @@ payload:
   - +.obduratefizzylament.com
   - +.obdurateinevitablewisdom.com
   - +.obedientbirthday.pro
+  - +.obekyipolomfr.site
   - +.obepiiyefn.com
   - +.obepsnuyruuou.website
   - +.oberpfalzmedien.de
@@ -42493,6 +42554,7 @@ payload:
   - +.odnocdhhyt.in
   - +.odnvuulzciaxm.space
   - +.odnwadzre.in
+  - +.odoikfysgcdql.space
   - +.odologyelicit.com
   - +.odonatezinnias.rest
   - +.odoscope.cloud
@@ -42535,6 +42597,7 @@ payload:
   - +.oekkuthy.com
   - +.oeknzzjvrsjia.site
   - +.oelctjbbdajev.site
+  - +.oemawhjbxxsku.online
   - +.oemojleepbqkd.space
   - +.oempafnyfiexpe.com
   - +.oenmjrmpcefuy.space
@@ -42608,6 +42671,7 @@ payload:
   - +.ofgbrixdfnebe.site
   - +.ofgfkiot.in
   - +.ofgjgikbft4.qrmujvt3vljwgv1zznmrq1.cyou
+  - +.ofgjqsbqpgdpn.online
   - +.ofgxwyvlechxd.site
   - +.ofhkcsf.com
   - +.ofiywatidyhuq.site
@@ -42843,6 +42907,7 @@ payload:
   - +.ojwecrhig.com
   - +.ojwkmgtrygxra.space
   - +.ojxdcxgkozqw.com
+  - +.ojxhwdsgyudlg.site
   - +.ojxtxmaivsavq.site
   - +.ojyktbviwfbqx.site
   - +.ojyneijlxlekv.site
@@ -42930,6 +42995,7 @@ payload:
   - +.olmiweb.com
   - +.olmqggqwmh.com
   - +.olmranzgvyfoy.site
+  - +.olnnwsojloddq.online
   - +.olntyyszaelkp.online
   - +.olopisotmvkug.site
   - +.olopruy.com
@@ -43540,6 +43606,7 @@ payload:
   - +.ota.cartrawler.com
   - +.otaavlxnmqwyi.online
   - +.otakusphere.online
+  - +.otalkkcdelhxi.website
   - +.otbuzvqq8fm5.com
   - +.otcgjfkmkwwcu.site
   - +.otcofjacpz.in
@@ -43811,6 +43878,7 @@ payload:
   - +.owvkfujan.com
   - +.owvqpfbrrk.com
   - +.owwbulasllttm.space
+  - +.owxaffdfiob.in
   - +.owxjywbradusj.online
   - +.owywlwjvvkcjc.site
   - +.owzdrtjsqapjl.space
@@ -44258,6 +44326,7 @@ payload:
   - +.papoto.com
   - +.pappagallu.onefootball.com
   - +.papxhwugruatm.space
+  - +.paqvwkvexmqyv.site
   - +.paqxspfbapsai.site
   - +.paraderascaldefinitely.com
   - +.paradise1972.com
@@ -44587,6 +44656,7 @@ payload:
   - +.pdtbeniqslrjg.online
   - +.pdtyhplauzdtu.online
   - +.pduerkul.com
+  - +.pdumoontrmwtd.space
   - +.pdurhalrmokeb.space
   - +.pdvacde.com
   - +.pdwohozrzypdc.site
@@ -45637,6 +45707,7 @@ payload:
   - +.plqfevftpkfsq.site
   - +.plqrvnpy.com
   - +.plrohetmanyfj.space
+  - +.plrrztnyxaiam.site
   - +.plrst.com
   - +.pls.prd.mz.internal.unity3d.com
   - +.pls.resio.top
@@ -46185,7 +46256,6 @@ payload:
   - +.prategybes.cfd
   - +.pravdastat.com
   - +.prawn.lionsmouth.digital
-  - +.prawnyclomped.cfd
   - +.prayersoriginate.com
   - +.prbxckwtajncq.space
   - +.prchecker.info
@@ -47044,6 +47114,7 @@ payload:
   - +.pvdbkr.com
   - +.pvdnugjwyrkad.website
   - +.pvdovioxxfhkm.site
+  - +.pvdsnjynikbno.website
   - +.pveldvvjrvgru.site
   - +.pvfhocrbuquxs.space
   - +.pvgbwckgrfmic.site
@@ -47078,6 +47149,7 @@ payload:
   - +.pvvyagnkdzmjc.site
   - +.pvwranjflcsmj.online
   - +.pvyaezptceaba.website
+  - +.pvybnyzijakfa.site
   - +.pvzesryoifiit.online
   - +.pvzwcgmwulngj.site
   - +.pw.el5mkglr9e8cuxn8f.cyou
@@ -47540,6 +47612,7 @@ payload:
   - +.qgthiomylmdvo.online
   - +.qgtlndbjewjxa.website
   - +.qguhxvmzvkdyd.online
+  - +.qgutdmnicjgrf.space
   - +.qguveforyqxvm.space
   - +.qguwsuivlnmxr.site
   - +.qguzeitrchyce.space
@@ -47697,6 +47770,7 @@ payload:
   - +.qlhbogdkshotr.website
   - +.qlhjhftuamztl.site
   - +.qlihcdthteggq.site
+  - +.qlindbpmdbhkk.website
   - +.qliqxaxsajpls.space
   - +.qliwncicprtay.site
   - +.qljbncscqxlez.online
@@ -48319,6 +48393,7 @@ payload:
   - +.qzdsycgjsiakb.site
   - +.qzgn652dp.com
   - +.qzhjpkgifhcfh.space
+  - +.qziwudvxehuaw.space
   - +.qzizvxzcdvxnd.website
   - +.qzlaudzwcepvq.site
   - +.qzogulnggdfsi.online
@@ -49555,6 +49630,7 @@ payload:
   - +.rhqpbhziedqgz.site
   - +.rhrrf.cn
   - +.rhryzalobfgjf.website
+  - +.rhstzrjzvgals.space
   - +.rhubarbambassadorweep.com
   - +.rhubbnpmaumhr.website
   - +.rhudsplm.com
@@ -50182,6 +50258,7 @@ payload:
   - +.rsxkamyyjynij.online
   - +.rsxtfdioslotg.online
   - +.rsxtxfgrowhzm.online
+  - +.rszahdvzcsexl.site
   - +.rt.buzzni.com
   - +.rt.cdnmedia.tv
   - +.rt.flix360.com
@@ -50781,6 +50858,7 @@ payload:
   - +.rxscledbyfgos.site
   - +.rxthdr.com
   - +.rxtmacovshgri.online
+  - +.rxvlamguhhffm.site
   - +.rxvyaqqvdnblc.space
   - +.rxwjetugafkwt.online
   - +.rxyicljgqjtyk.space
@@ -51906,6 +51984,7 @@ payload:
   - +.servh.net
   - +.service-ad-image-ga.prd.pluto.tv
   - +.service-ad-impression-proxy-use1-1.prd.pluto.tv
+  - +.service-ads-api.tver.jp
   - +.service-api.accesstrade.vn
   - +.service-api.flarelane.com
   - +.service-umami.di4cpc.easypanel.host
@@ -52969,7 +53048,6 @@ payload:
   - +.soargeiazhbti.site
   - +.sobakenchmaphk.com
   - +.sobbingvarypainting.com
-  - +.sober.hely.tech
   - +.soberanvil.com
   - +.soberlynittier.rest
   - +.soberspawns.click
@@ -57832,6 +57910,7 @@ payload:
   - +.tl2go.com
   - +.tl9q49ffi.com
   - +.tlads.midtc.com
+  - +.tlaihaaylyerw.site
   - +.tlawfknxxcgay.space
   - +.tlbiqmqbefcty.space
   - +.tlbkbkm2cq18lp9l1xjxe6.cyou
@@ -60069,6 +60148,7 @@ payload:
   - +.tyimgmegpirwo.online
   - +.tyingtastevolleyball.com
   - +.tyj.cxxciyprg1nbhmw.cyou
+  - +.tyjgfrththptw.online
   - +.tyjitvdujivma.space
   - +.tykkffdzmrobu.space
   - +.tykkwkgnamuxr.site
@@ -60624,6 +60704,7 @@ payload:
   - +.ukadh.livelyroot.com
   - +.ukaglktn.com
   - +.ukankingwithea.com
+  - +.ukawtjijpldyt.site
   - +.ukbanners.com
   - +.ukclugv21zero4vfwq6tz64wpue.cyou
   - +.ukdsrrqgalaej.site
@@ -60651,6 +60732,7 @@ payload:
   - +.ukoonrbkzvikf.site
   - +.ukppvsiuefxfs.website
   - +.ukrjtyqqomrof.online
+  - +.ukrnkadtkauzl.website
   - +.uks8suop4b.com
   - +.uktgg.dev-tester.com
   - +.ukttprhczeozj.site
@@ -62305,6 +62387,7 @@ payload:
   - +.veybl6f3o.com
   - +.veygrecmbugnz.online
   - +.veyszc.com
+  - +.vezptkibozmkn.space
   - +.vf89krpvny7zmnbt384621.cyou
   - +.vfadnduognhzg.website
   - +.vfamnpvtqmhpw.site
@@ -62313,6 +62396,7 @@ payload:
   - +.vfbyodygylncy.site
   - +.vfcakwrxiaaws.site
   - +.vfcv.cn
+  - +.vfdwkyhfuqnqn.space
   - +.vfdwwazxbnguh.site
   - +.vfeb938f3k2wtw6vi5.cyou
   - +.vffiobtknfxce.online
@@ -63996,6 +64080,7 @@ payload:
   - +.wehcqqqrrnxmd.space
   - +.wehleiidgtbey.website
   - +.wehoiczh.com
+  - +.wehpgmkensrmw.online
   - +.weiakbtck.com
   - +.weiekbrbolvvk.online
   - +.weightfeathersoffhand.com
@@ -64514,6 +64599,7 @@ payload:
   - +.wjqernneeknag.space
   - +.wjqggghyphwsd.online
   - +.wjrgpoblcwefi.space
+  - +.wjroxbtlikubl.site
   - +.wjtckivks.com
   - +.wjtgwtedzibzu.online
   - +.wjualftrzhelu.site
@@ -64554,6 +64640,7 @@ payload:
   - +.wktcwjlzpeicg.website
   - +.wktmzgeadgmje.com
   - +.wktowncuthsvf.site
+  - +.wkusiexfhytzz.site
   - +.wkwdmllrmscgp.space
   - +.wkwggnhgriwkr.space
   - +.wkxoekfewmfur.space
@@ -64738,6 +64825,7 @@ payload:
   - +.wombierfloc.com
   - +.wombiershlock.rest
   - +.womenmoss.com
+  - +.womerahhackbut.rest
   - +.wompanalytics.azurewebsites.net
   - +.womxwsnxadxtl.space
   - +.woncherish.com
@@ -65060,6 +65148,7 @@ payload:
   - +.wtroovmmh.com
   - +.wtsbmtpmcsxvd.website
   - +.wtshkjtmmrvvi.online
+  - +.wtuarrlwe.de
   - +.wtufqkijiqssw.site
   - +.wtuwgbjrkj.com
   - +.wtwfocbffqqzdz.com
@@ -65447,6 +65536,7 @@ payload:
   - +.xayywzcbeudmh.website
   - +.xb.363ur3tk9ux7yuyuy.cyou
   - +.xb16ehrpkc5pfcify6hqx.cyou
+  - +.xbalamxxugrxh.site
   - +.xbam7box6.com
   - +.xbarbppqv.com
   - +.xbbnshajxovxo.space
@@ -65677,6 +65767,7 @@ payload:
   - +.xglwccwyqt.com
   - +.xgmvcvggglcur.online
   - +.xgnjlqxexgekq.site
+  - +.xgnsuvcmahykr.space
   - +.xgpdevelfeeea.space
   - +.xgpjfodcgotct.site
   - +.xgqdhdfonieol.website
@@ -65826,6 +65917,7 @@ payload:
   - +.xjokysmaaoipz.space
   - +.xjoptmbmfrcdr.site
   - +.xjorwrazdqlzg.online
+  - +.xjqsuxluespkm.website
   - +.xjrwxfdphc.com
   - +.xjsgturadzcgo.online
   - +.xjsrwaltfysgs.site
@@ -65951,6 +66043,7 @@ payload:
   - +.xmadsapi.joboko.com
   - +.xmaguskz.in
   - +.xmayktavadugm.site
+  - +.xmccrelarzjhm.site
   - +.xmcoepzjqqmak.site
   - +.xmekxlhqdcqbj.site
   - +.xmggucgmy.com
@@ -67392,6 +67485,7 @@ payload:
   - +.yabuka.com
   - +.yabun.club
   - +.yabzgnznpvuls.site
+  - +.yacalsarkine.cfd
   - +.yacfpnpspbvtd.space
   - +.yachtcancerbinary.com
   - +.yackbbyyktcgj.site
@@ -67994,6 +68088,7 @@ payload:
   - +.ynxkrnzsgnrfd.online
   - +.ynylicdrkzbtp.space
   - +.ynzhby.com
+  - +.ynzyiiglyaqrs.online
   - +.ynzziedpiyeyy.space
   - +.yoads.net
   - +.yoahwdxspvxwq.online
@@ -68084,6 +68179,7 @@ payload:
   - +.yoursmut.com
   - +.yourwebbars.com
   - +.youservit.com
+  - +.youstarsbuilding.com
   - +.youtubesave.org
   - +.yovcb.com
   - +.yovoads.com
@@ -68199,6 +68295,7 @@ payload:
   - +.yrtabkuyqxece.website
   - +.yrtace.com
   - +.yrtajivgfzoqr.site
+  - +.yrteddziinerc.online
   - +.yrujkbsgmarpf.space
   - +.yrupvrsguhuln.site
   - +.yrvamtdweysom.site
@@ -68880,6 +68977,7 @@ payload:
   - +.zhaner.xyz
   - +.zhangyuyidong.cn
   - +.zhanzhang.net
+  - +.zhbhxxlqjowla.website
   - +.zhdqegmnehrpl.site
   - +.zhdwlnwvknhki.online
   - +.zhefrxsikmtui.site
